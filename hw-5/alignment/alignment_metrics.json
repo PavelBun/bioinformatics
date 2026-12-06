@@ -1,0 +1,28 @@
+{
+  "sequence": "MIPLLLAALLCVPAGALTCYGDSGQPVDWFVVYKLPALRGSGEAAQRGLQYKYLDESSGGWRDGRALINSPEGAVGRSLQPLYRSNTSQLAFLLYNDQPP",
+  "length": 100,
+  "predictors": {
+    "ESMFold": {
+      "ptm": 0.603,
+      "plddt": 72.557,
+      "num_recycles": 3
+    },
+    "RoseTTAFold2": {
+      "plddt": 0.782,
+      "plddt_100": 78.2,
+      "pae": 9.484,
+      "num_recycles": 6,
+      "msa_depth": 2048
+    }
+  },
+  "alignment": {
+    "method": "jFATCAT-rigid",
+    "tool": "RCSB PDB Pairwise Structure Alignment (https://www.rcsb.org/alignment)",
+    "rmsd_angstrom": 3.05,
+    "tm_score": 0.66,
+    "identity_percent": 94,
+    "aligned_residues": 92,
+    "sequence_length": 100,
+    "modeled_residues": 100
+  }
+}
