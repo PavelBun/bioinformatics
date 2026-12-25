@@ -1,0 +1,36 @@
+{
+  "accession_id": "1GQ4",
+  "lig_id": "ALBT",
+  "smiles": "CC(C)(C)NCC(O)C1=CC(CO)=C(O)C=C1",
+  "force_field": "MMFF94s",
+  "grid_center": [
+    -7.459,
+    26.343,
+    19.124
+  ],
+  "grid_size": [
+    26.436,
+    32.715,
+    33.313
+  ],
+  "pocket_residues": [
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    96,
+    97,
+    98,
+    99
+  ],
+  "num_poses": 9,
+  "top_cmpx_pdb": "C:\\Programming\\bioinf\\hw-6\\1GQ4_albuterol_docked.pdb"
+}
